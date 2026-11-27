@@ -4,10 +4,8 @@
 
 #### About me
 
-- 🔭 I’m a Geodata Scientist and Remote Sensing Data Engineer
-- 🌱 I have 5 years of experience with GIS and EO.
-- 💬 I'm Brazilian and my background is Geology
-- 🌎 Besides programming, I have experience with QGIS and spatial analysis.
+- 🔭 I’m a Geospatial Data Engineer 
+- 🌱 I have 5 years of experience with geospatial data and EO.
 
 - Languages:
 
@@ -41,9 +39,8 @@
 
 #### Stats for nerds
 
-[![Rodreras's github stats](https://github-readme-stats.vercel.app/api?username=rodreras)](https://github.com/anuraghazra/github-readme-stats)
+[![Rodreras's GitHub stats](https://github-stats-extended.vercel.app/api?username=rodreras)](https://github.com/stats-organization/github-stats-extended)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rodreras)](https://github.com/anuraghazra/github-readme-stats)
 
 
 
