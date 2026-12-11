@@ -1,46 +1,28 @@
-# [Rodrigo Brust](https://www.linkedin.com/in/rodrigobrust/) 
+# Rodrigo Brust Santos
 
-## Hi there 👋 Welcome to my GitHub Profile! 
+I’m a geospatial data engineer with a background in geology and remote sensing. I build pipelines for satellite imagery, LiDAR, and environmental data. At Enline Energy, I lead technical development for vegetation management and cut a LiDAR and raster processing workflow from two days to three hours. At CEiiA, I automated satellite image calibration and geolocation.
 
-#### About me
+[LinkedIn](https://www.linkedin.com/in/rodrigobrust/) · [Portfolio](https://rodreras.github.io/) · [Medium](https://rodreras.medium.com)
 
-- 🔭 I’m a Geospatial Data Engineer 
-- 🌱 I have 5 years of experience with geospatial data and EO.
+## What I work with
 
-- Languages:
+- **Data engineering** — Python and SQL for ETL, Airflow and Docker for orchestration and deployment, and Dask and PyArrow for batch processing.
+- **Earth observation** — LiDAR, multispectral imagery, and Sentinel-1 radar. I process rasters with GDAL, Rasterio, and xarray, and use GeoPandas and QGIS for vector analysis and mapping.
+- **Spatial databases and cloud publishing** — DuckDB Spatial and PostGIS for spatial queries, STAC for cataloging, GeoParquet for analysis, and PMTiles and MapLibre for web maps. I publish geospatial datasets on Google Cloud Storage.
 
-![Python Badge](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## Projects and libraries
 
-- Database: 
- 
-![Postgressql Badge](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+- **FIRMS AI** — A command-line prototype for asking questions about South American active-fire detections. Maritaca selects a Python tool, and DuckDB Spatial queries the published GeoParquet files to calculate counts, trends, and rankings. [firms-ai](https://github.com/rodreras/firms-ai)
+- **FIRMS South America pipeline** — Publishes NASA MODIS and VIIRS detections as annual GeoParquet files, with H3 summaries, PMTiles, and a public STAC catalog on Google Cloud Storage. [firms-pipeline](https://github.com/rodreras/firms-pipeline)
+- **rockbands** — A Python library for calculating mineral exploration band ratios and RGB composites from ASTER, Landsat, and Sentinel-2 imagery. [rockbands](https://github.com/rodreras/rockbands)
+- **Awesome Mining Band Ratio** — A reference for published band ratios and mineral spectral signatures used in remote sensing for mineral exploration. [awesome-mining-band-ratio](https://github.com/rodreras/awesome-mining-band-ratio)
+- **Protected Areas ETL** — An Airflow pipeline that turns Sentinel-1 radar observations into time series for monitoring deforestation risk in Brazilian Indigenous territories. It reads imagery from Microsoft Planetary Computer and stores results in PostGIS. [protected_areas_etl](https://github.com/rodreras/protected_areas_etl)
 
+## Open-source contributions
 
-- Frameworks:
+I’ve contributed to [Awesome Spectral Indices](https://github.com/awesome-spectral-indices/awesome-spectral-indices), [Portolan](https://github.com/portolan-sdi), and [Orthority](https://github.com/leftfield-geospatial/orthority).
 
-![Raspberrypi Badge](https://img.shields.io/badge/RASPBERRY%20PI-C51A4A.svg?&style=for-the-badge&logo=raspberry%20pi&logoColor=white)
+## 2025 study roadmap
 
-![Jupyternotebook Badge](https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white)
-
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-
-- 2025 Study Track
-
-  - [Docker](https://github.com/rodreras/docker_studies)
-  - [Remote Sensing and GEE](https://github.com/rodreras/remote-sensing-studies)
-  - [ML and DL](https://github.com/rodreras/machine-deep-learning-studies)
-  - [Spatial SQL]()
-
-
-#### Get in touch
-[![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&link=https://www.linkedin.com/in/rodrigobrust/)](https://www.linkedin.com/in/rodrigobrust/)
-
-[![Medium Badge](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white&link=https://rodreras.medium.com)](https://rodreras.medium.com)
-
-#### Stats for nerds
-
-[![Rodreras's GitHub stats](https://github-stats-extended.vercel.app/api?username=rodreras)](https://github.com/stats-organization/github-stats-extended)
-
-
-
-
+- [Remote sensing and Google Earth Engine](https://github.com/rodreras/remote-sensing-studies)
+- [Machine learning and deep learning](https://github.com/rodreras/machine-deep-learning-studies)
